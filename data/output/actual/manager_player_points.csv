@@ -1,10 +1,10 @@
 name,team_name,player_id,full_name,team,goals
 Alice Teigh,Alice’s Angels,WSL_0180,Beata Olsson,Liverpool,4.5
 Alice Teigh,Alice’s Angels,WSL_0349,Alexia Putellas,London City Lionesses,3.0
-Alice Teigh,Alice’s Angels,WSL_0018,Alessia Russo,Arsenal,1.58
+Alice Teigh,Alice’s Angels,WSL_0018,Alessia Russo,Arsenal,1.75
 Alice Teigh,Alice’s Angels,WSL_0231,Khadija Shaw,Manchester City,1.43
 Alice Teigh,Alice’s Angels,WSL_0015,Olivia Smith,Arsenal,0.5
-Amy Kanold-Madla,The Mead for Speed ,WSL_0018,Alessia Russo,Arsenal,1.58
+Amy Kanold-Madla,The Mead for Speed ,WSL_0018,Alessia Russo,Arsenal,1.75
 Amy Kanold-Madla,The Mead for Speed ,WSL_0231,Khadija Shaw,Manchester City,1.43
 Amy Kanold-Madla,The Mead for Speed ,WSL_0263,Ella Toone,Manchester United,1.0
 Amy Kanold-Madla,The Mead for Speed ,WSL_0348,Selina Cerci,Arsenal,0.0
@@ -17,7 +17,7 @@ Beth Lewis,Beth's Booming Army!,WSL_0055,Océane Hurtré,Birmingham City,0.0
 Beth Lewis,Beth's Booming Army!,WSL_0019,Stina Blackstenius,Arsenal,0.0
 Hannah Elizabeth Barker,Barker's Ballerz,WSL_0123,Aggie Beever-Jones,Chelsea,2.0
 Hannah Elizabeth Barker,Barker's Ballerz,WSL_0366,Holly McNamara,Everton,1.0
-Hannah Elizabeth Barker,Barker's Ballerz,WSL_0018,Alessia Russo,Arsenal,0.33
+Hannah Elizabeth Barker,Barker's Ballerz,WSL_0018,Alessia Russo,Arsenal,0.5
 Hannah Elizabeth Barker,Barker's Ballerz,WSL_0011,Mariona Caldentey,Arsenal,0.0
 Hannah Elizabeth Barker,Barker's Ballerz,WSL_0020,Michelle Agyemang,Arsenal,0.0
 Hannah Elizabeth Barker,Barker's Ballerz,WSL_0038,Rachel Daly,Aston Villa,0.0
@@ -29,10 +29,10 @@ Holly Tidball,Shawshank Redemption,WSL_0344,Georgia Stanway,Arsenal,0.25
 Ian Lewis,Five Star WFC,WSL_0349,Alexia Putellas,London City Lionesses,3.0
 Ian Lewis,Five Star WFC,WSL_0266,Elisabeth Terland,Manchester United,2.0
 Ian Lewis,Five Star WFC,WSL_0231,Khadija Shaw,Manchester City,1.43
+Ian Lewis,Five Star WFC,WSL_0018,Alessia Russo,Arsenal,0.5
 Ian Lewis,Five Star WFC,WSL_0111,Alyssa Thompson,Chelsea,0.5
 Ian Lewis,Five Star WFC,WSL_0015,Olivia Smith,Arsenal,0.5
-Ian Lewis,Five Star WFC,WSL_0018,Alessia Russo,Arsenal,0.33
-Janine Lewis,Mama's Angels,WSL_0018,Alessia Russo,Arsenal,1.58
+Janine Lewis,Mama's Angels,WSL_0018,Alessia Russo,Arsenal,1.75
 Janine Lewis,Mama's Angels,WSL_0231,Khadija Shaw,Manchester City,1.43
 Janine Lewis,Mama's Angels,WSL_0356,Kadidiatou Diani,London City Lionesses,1.33
 Janine Lewis,Mama's Angels,WSL_0306,Kirsty Hanson,Tottenham Hotspur,0.6
@@ -49,7 +49,7 @@ Megan Luxford,Kcc me rollin',WSL_0231,Khadija Shaw,Manchester City,1.43
 Megan Luxford,Kcc me rollin',WSL_0208,Freya Godfrey,London City Lionesses,1.0
 Megan Luxford,Kcc me rollin',WSL_0011,Mariona Caldentey,Arsenal,0.0
 Megan Luxford,Kcc me rollin',WSL_0308,Victoria Pelova,Tottenham Hotspur,0.0
-Paddy Smith,UpTheImps,WSL_0018,Alessia Russo,Arsenal,1.58
+Paddy Smith,UpTheImps,WSL_0018,Alessia Russo,Arsenal,1.75
 Paddy Smith,UpTheImps,WSL_0231,Khadija Shaw,Manchester City,1.43
 Paddy Smith,UpTheImps,WSL_0356,Kadidiatou Diani,London City Lionesses,1.33
 Paddy Smith,UpTheImps,WSL_0353,Lisa Baum,Arsenal,1.0
