@@ -3,5 +3,6 @@ numpy
 plotly
 pylint
 black
-streamlit
+streamlit[auth]>=1.42,<2
 gspread>=6,<7
+psycopg[binary]>=3.2,<4
