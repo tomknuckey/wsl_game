@@ -155,6 +155,12 @@ A blank `goals` value, or an omitted `goals` column, counts as one goal. Enter `
 ## Project Notes
 
 - [Web app plan](docs/webapp_plan.md): current app status and planned participant-input workflow.
+- [Auth0 + Neon proof-of-concept plan](docs/proof_of_concept_plan.md): setup and
+  validation steps for the authentication and transactional database pilot.
+- [Database provider comparison](docs/database_provider_comparison.md): costs
+  and trade-offs for Neon, AWS RDS, Databricks Lakebase, and Supabase.
+- [Auth0 + Neon plan risk register](docs/risk_register.md): risks,
+  mitigations, and verification steps for the proof of concept and migration.
 - [Google Sheets transfer storage scope](docs/google_sheets_transfer_storage_scope.md): implementation scope and storage behavior.
 - [Project plan](docs/plan_2026_09_17.md): priorities and outstanding improvements.
 - [Player description experiment learnings](docs/player_description_experiment.md): what the local LLM attempt showed and how to approach it if resumed.
